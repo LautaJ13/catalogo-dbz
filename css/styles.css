@@ -411,8 +411,9 @@ body {
 
 h1 {
   font-family: Orbitron, sans-serif;
-  font-size: clamp(1.5rem, 3vw, 2.4rem);
-  line-height: 1;
+  font-size: clamp(1.15rem, 2.6vw, 2rem);
+  line-height: 1.15;
+  max-width: 18ch;
 }
 
 h1 em {
